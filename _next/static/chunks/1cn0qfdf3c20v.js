@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,92094,e=>{"use strict";var r=e.i(71645),t=e.i(75679);e.s(["PropertyViewTracker",0,function({referenceCode:e}){let c=(0,r.useRef)(!1);return(0,r.useEffect)(()=>{c.current||(c.current=!0,(0,t.trackEvent)("property_view",{reference_code:e}))},[e]),null}])}]);
