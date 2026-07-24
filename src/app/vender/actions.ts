@@ -1,5 +1,3 @@
-"use server";
-
 import { leadSchema } from "@/lib/lead-schema";
 import { checkRateLimit } from "@/lib/rate-limit";
 

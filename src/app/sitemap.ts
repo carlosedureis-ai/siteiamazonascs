@@ -3,6 +3,8 @@ import { isDemoMode } from "@/config/server";
 import { siteConfig } from "@/config/site";
 import { getProperties } from "@/data/properties";
 
+export const dynamic = "force-static";
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes = ["", "/imoveis", "/vender", "/sobre", "/contato", "/privacidade", "/cookies"];
   const entries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({

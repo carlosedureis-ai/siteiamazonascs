@@ -12,10 +12,11 @@ import { formatPrice, formatPropertyMetric } from "@/lib/format";
 import { JsonLd } from "@/lib/json-ld";
 import { AnimatedSection, Reveal, StaggerContainer, StaggerItem } from "@/components/animations";
 
-export const revalidate = 60;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const properties = await getProperties();
+  if (properties.length === 0) return [{ slug: "placeholder-property" }];
   return properties.map((property) => ({ slug: property.slug }));
 }
 
